@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shipping-calculator"
+version = "0.1.0"
+description = "Weight and dimensional-weight shipping calculator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+test = ["pytest>=8.4.2,<9"]
+
+[project.scripts]
+shipping-calculator = "shipping_calculator.cli:main"
